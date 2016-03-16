@@ -9,6 +9,7 @@
 
 ## Future tasks.
 
+* Block transfers
 * Python API
 * LWM2M Discover support
 * Reduce memory footprint
