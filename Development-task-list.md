@@ -14,5 +14,7 @@
 * LWM2M Discover support
 * Reduce memory footprint
 * Improve IPC mechanism
+* LWM2M ACL support
+* LWM2M Queue mode
 
 
