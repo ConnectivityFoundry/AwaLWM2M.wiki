@@ -4,7 +4,7 @@
 
 ## Current Development tasks.
 
-* Finalise Awa Static API
+* Erbium support
 * Add DTLS support
 
 ## Future tasks.
